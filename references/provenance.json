@@ -1,0 +1,61 @@
+{
+  "candidateId": "c5be3353-e8c2-4032-bb97-70c49e5ca7b1",
+  "projectId": "ds-design-system",
+  "runId": "7732189a-792f-4cff-ad1f-a27d49b395f8",
+  "conversationId": "ed5c68ef-cb2e-4608-ad3e-2f0c1241ad7d",
+  "provenance": {
+    "summary": "Detected from DESIGN.md, README.md, SKILL.md, ui_kits/app/README.md, context/source-context.md, context/local-code/webapp.md, assets/README.md after a successful run.",
+    "detectedAt": 1781208778328
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "DESIGN.md",
+      "label": "DESIGN.md",
+      "size": 19022,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 9006,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 5969,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "ui_kits/app/README.md",
+      "label": "ui_kits/app/README.md",
+      "size": 3236,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "context/source-context.md",
+      "label": "context/source-context.md",
+      "size": 9447,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "context/local-code/webapp.md",
+      "label": "context/local-code/webapp.md",
+      "size": 29223,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "assets/README.md",
+      "label": "assets/README.md",
+      "size": 1320,
+      "copied": true
+    }
+  ]
+}
